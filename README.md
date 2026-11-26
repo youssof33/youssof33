@@ -8,13 +8,13 @@ Computer Engineering student passionate about **AI, robotics, UAVs, and embedded
 Building intelligent systems through software, hardware, and engineering.
 
 <p align="center">
-  <a href="https://youssofhossam.vercel.app/">
+  <a href="https://youssofhossam.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Website" />
   </a>
-  <a href="https://github.com/youssof33">
+  <a href="https://github.com/youssof33" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/youssof-hossam-68587a316/">
+  <a href="https://www.linkedin.com/in/youssof-hossam-68587a316/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="mailto:youssofhossam33@gmail.com">
